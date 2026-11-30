@@ -1,7 +1,7 @@
 # 数值锚点、可达供给和分布校准
 
 - id: `PRO-NUM-001-anchor-distribution-calibration`
-- content_version: `2`
+- content_version: `3`
 - role: `NUM`
 - eligibility: `candidate`
 - legacy_evidence: 原版 历史内容与验证（宿主可选参考，按当前项目入口定位）；其validating与冻结PASS不证明本版有效。
@@ -19,6 +19,12 @@
 5. 确定性错误可在授权内修正；体验或公平目标需真实证据和用户重要取舍。仿真只支持给定模型，不伪造实战表现。
 
 可选操作方法：[balance-matrix-review](../methods/balance-matrix-review.method.md)、[causal-system-map](../methods/causal-system-map.method.md)。
+
+## 兑现轨迹与不利供给
+
+按普通路径记录取得、可装配、首次有用、再次使用或重配；列个人资源、共享容量、保底和不利结果。把静态足量、实际可达和改变玩法分开验证。
+
+合成检查：期望五次掉落一次，但20%独立掉落连续五次落空仍有32.768%概率。若该能力是必经前提，先检验确定供给或替代路线；若只是可选构筑，允许不同路径，不擅自将所有奖励保底化。
 
 ## 展开例与反例
 

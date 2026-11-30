@@ -1,7 +1,7 @@
 # 世界规则、冲突与角色行动动机
 
 - id: `PRO-NAR-002-world-conflict-character-motivation-review`
-- content_version: `2`
+- content_version: `3`
 - role: `NAR`
 - eligibility: `candidate`
 - legacy_evidence: 原版 历史内容与验证（宿主可选参考，按当前项目入口定位）；其validating与冻结PASS不证明本版有效。
@@ -19,6 +19,12 @@
 5. 输出最小冲突骨架、动机断点与可验证选择，重要主题变化交用户；缺玩家反馈时不宣称共情成立。
 
 可选操作方法：[experience-hypothesis-chain](../methods/experience-hypothesis-chain.method.md)。
+
+## 用可玩片段检验世界与玩法
+
+选择代表性或高不确定片段，连接人物、环境、情节与目标、行动、规则、结果；对照世界要求的行为是否被玩法允许，例外是否有条件和代价。片段只是局部压力测试，不证明整个世界均匹配。
+
+合成检查：世界宣称资源珍稀，主要行动却能无限无代价生成同类资源；先判是有意反差、规则缺口还是语境不同，再给调整。表达关怀可通过行动和持续痕迹完成，不强迫所有片段有角色争执。
 
 ## 展开例与反例
 

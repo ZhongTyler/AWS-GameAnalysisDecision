@@ -1,7 +1,7 @@
 # 体验承诺与可验证范围取舍
 
 - id: `PRO-LD-001-experience-mvp-tradeoff-review`
-- content_version: `2`
+- content_version: `3`
 - role: `LD`
 - eligibility: `candidate`
 - legacy_evidence: 原版 历史内容与验证（宿主可选参考，按当前项目入口定位）；其validating与冻结PASS不证明本版有效。
@@ -19,6 +19,12 @@
 5. 准备可运行验证、失败与恢复路径及必要体验观察；依证据决定保留、缩小或待定，不把MVP文件完整称为体验通过。
 
 可选操作方法：[experience-hypothesis-chain](../methods/experience-hypothesis-chain.method.md)、[reverse-milestone-plan](../methods/reverse-milestone-plan.method.md)。
+
+## 反查整体必要条件
+
+将每个保留的体验片段向前追到知识、能力和资源，向后追到结果反馈与恢复；删掉一项时写哪条关系仍能成立。只用一种设计风格或角色名称不能证明整体覆盖。
+
+合成检查：保留一次完整推理、删重复房间可以缩范围；删掉证据反馈、靠用户口头说明补齐则损伤验证。整体依赖不清时转 PRO-XD-002-whole-experience-review，已定的局部按钮错误直接修，不重开目标讨论。
 
 ## 展开例与反例
 

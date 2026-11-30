@@ -1,7 +1,7 @@
 # 高影响学习决策中的条件判断与补证
 
 - id: `PRO-UX-003-decision-hold-evidence-reentry`
-- content_version: `2`
+- content_version: `3`
 - role: `UX`
 - eligibility: `candidate`
 - legacy_evidence: 原版 历史内容与验证（宿主可选参考，按当前项目入口定位）；其validating与冻结PASS不证明本版有效。
@@ -19,6 +19,12 @@
 5. 返回推荐、取舍、关键未知和重入条件，用户决定由宿主记录。若低成本事实足以支持局部修正就直接消费，无需人工重新批准。
 
 可选操作方法：[experience-hypothesis-chain](../methods/experience-hypothesis-chain.method.md)。
+
+## 将证据缺口限制在受影响决定
+
+列当前证据能支持的局部动作、仍缺的独立应用或迁移证据，以及何种结果会改变永久删除/强制改动的判断。继续授权内查证与可逆修正，不让一个高影响决定冻结全部分析。
+
+合成检查：只有箭头跟随记录，不足以永久去掉提示；可以先修已确认的输入冲突并保留访问辅助。后续同版本独立应用证据到来时再回看，用户已经决定的目标不重复索取批准。
 
 ## 展开例与反例
 

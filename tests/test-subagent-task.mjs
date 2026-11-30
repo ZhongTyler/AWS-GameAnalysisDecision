@@ -21,12 +21,22 @@ assert.throws(() => prepareSubagentTask({...task, accepted: true}), /Unknown/); 
 assert.throws(() => prepareSubagentTask({...task, host_facts: {}}), /array/); checks++;
 const empty = prepareSubagentTask(task);
 assert.deepEqual(empty.professional.assets, []); checks++;
+assert.equal(Object.hasOwn(empty, 'completion_conditions'), false); checks++;
+const scoped = prepareSubagentTask({...task, completion_conditions: [{id: 'recovery', question: 'Check whether the state can recover when the participant leaves.'}]});
+assert.deepEqual(scoped.completion_conditions, [{id: 'recovery', question: 'Check whether the state can recover when the participant leaves.'}]);
+assert.deepEqual(scoped.completion_response_contract.unknown_requires, ['missing_facts', 'impact', 'next_check']); checks++;
+for (const value of [null, {}, ['a'], [{id: 'a', question: 'x', expected: 'gold'}], [{id: '../a', question: 'x'}], [{id: 'a', question: ''}], [{id: 'a', question: 'x'.repeat(801)}], [{id: 'a', question: 'x'}, {id: 'a', question: 'y'}], Array.from({length: 9}, (_, i) => ({id: `a${i}`, question: 'x'})), Array.from({length: 5}, (_, i) => ({id: `a${i}`, question: 'x'.repeat(700)}))]) {
+  assert.throws(() => prepareSubagentTask({...task, completion_conditions: value}), /completion|Completion|conditions/); checks++;
+}
 const normal = prepareSubagentTask({...task, selection: {problem: 'interaction-recovery'}});
 assert.ok(normal.professional.assets.some(a => a.id === 'PRO-UX-001-state-input-feedback-recovery-audit'));
 assert.ok(normal.professional.assets.every(a => a.use_status === 'normal')); checks++;
 const excluded = prepareSubagentTask({...task, selection: {ids: ['expert-UX']}});
 assert.deepEqual(excluded.professional.assets, []); checks++;
 const opted = prepareSubagentTask({...task, selection: {ids: ['expert-UX', 'PRO-UX-001-state-input-feedback-recovery-audit'], includeCandidates: true}});
+assert.equal(opted.professional_response_contract.unused_field, 'unused_assets');
+assert.ok(opted.professional.usage.every(item => item.available && ['normal','trial'].includes(item.status)));
+assert.ok(opted.professional.assets.every(item => item.available && ['normal','trial'].includes(item.use_status))); checks++;
 assert.deepEqual(opted.professional.assets.map(a => a.id), ['expert-UX', 'PRO-UX-001-state-input-feedback-recovery-audit']); checks++;
 for (const asset of opted.professional.assets) {
   assert.equal(asset.sha256, hash(fs.readFileSync(path.join(root, asset.path))));
@@ -51,7 +61,8 @@ assert.throws(() => prepareSubagentTask({...task, selection: {unrecognized: true
 const temporaryRoot = fs.mkdtempSync(path.join(os.tmpdir(), 'gad-subagent-'));
 try {
   const catalogue = JSON.parse(fs.readFileSync(path.join(root, 'agents/catalogue.json'), 'utf8'));
-  const snapshotPaths = ['agents/catalogue.json', 'agents/problem-routes.json', 'learning/state.json', `.codex/agents/${subagentType}.toml`, ...catalogue.assets.map(a => a.path)];
+  const snapshotPaths = ['agents/catalogue.json', 'agents/problem-routes.json', 'agents/execution-profiles.json', 'learning/state.json',
+    ...['tw_gad_investigator', 'tw_gad_gameplay', 'tw_gad_numbers', 'tw_gad_interaction'].map(name => `.codex/agents/${name}.toml`), ...catalogue.assets.map(a => a.path)];
   for (const relative of snapshotPaths) {
     const destination = path.join(temporaryRoot, relative);
     fs.mkdirSync(path.dirname(destination), {recursive: true});
@@ -95,3 +106,5 @@ try {
   fs.rmSync(resolved, {recursive: true, force: true});
 }
 console.log(`PASS: ${checks} subagent task checks, including CLI, state boundaries and content drift.`);
+// Keep the existing run-all entry responsible for the named-role contract too.
+await import('./test-expert-profiles.mjs');

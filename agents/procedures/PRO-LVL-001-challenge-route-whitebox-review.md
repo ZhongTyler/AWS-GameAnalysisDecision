@@ -1,7 +1,7 @@
 # 挑战、路线与白盒验证
 
 - id: `PRO-LVL-001-challenge-route-whitebox-review`
-- content_version: `2`
+- content_version: `3`
 - role: `LVL`
 - eligibility: `candidate`
 - legacy_evidence: 原版 历史内容与验证（宿主可选参考，按当前项目入口定位）；其validating与冻结PASS不证明本版有效。
@@ -19,6 +19,12 @@
 5. 输出决定当前建议的节点变化、灰盒假设和验证结果；缺玩家证据只收窄体验主张，不停止结构计算。
 
 可选操作方法：[challenge-rhythm-theme-plan](../methods/challenge-rhythm-theme-plan.method.md)。
+
+## 知识与空间的交叉检查
+
+通路图另列玩家可得线索和能力，比较主路、支路、提前到达和失败返回。需要时由 PRO-LVL-002 显式表示 AND/OR 前提；到达节点不等于已获得解法依据。
+
+合成检查：玩家战斗后从相似出口返回，来路和去路无法区分，先查地标与结构，而非直接增加长箭头。刻意迷失可以是目标，但下一步仍要有符合该目标的发现或恢复依据。
 
 ## 展开例与反例
 

@@ -1,7 +1,7 @@
 # 新机制的有效选择与跨情境验证
 
 - id: `PRO-GP-001-mechanic-cross-context-greybox`
-- content_version: `2`
+- content_version: `3`
 - role: `GP`
 - eligibility: `candidate`
 - legacy_evidence: 原版 历史内容与验证（宿主可选参考，按当前项目入口定位）；其validating与冻结PASS不证明本版有效。
@@ -21,6 +21,12 @@
 机制已存在却少有价值时，第2～4步可调用[同盘价值与机会成本比较](../methods/paired-state-value-comparison.method.md)：保留合法直接解／不行动、个人资源及换阵成本，比较到会影响判断的阶段后状态；再检查普通供给是否给过取得、装配和再次尝试的机会。局部特制题成立但普通路径没有机会时，先检查内容／供给；收益存在但玩家不可读时，检查反馈；仅在这些解释不足时再提出费用／范围修订。不把使用次数或可操作当有效选择，不另建一条同义Procedure。
 
 可选操作方法：[experience-hypothesis-chain](../methods/experience-hypothesis-chain.method.md)、[causal-system-map](../methods/causal-system-map.method.md)。
+
+## 机制容量、学习与价值类型
+
+保留同一核心规则，改变对象关系、状态或可用信息，检查是否产生新理解或新表达；只替换元素数量和执行长度时说明其实际目标。机制成立后检查普通流程能否取得、理解和再次使用。
+
+合成检查：浮箱既是通路又能控制水位，可让玩家重估同一性质；仅搬更多箱子不自动增加推理。目标是放松整理时，重复和感官反馈可以是价值，不强加风险收益分支。知识依赖转 PRO-LVL-002，症状不清转 PRO-XD-001。
 
 ## 展开例与反例
 

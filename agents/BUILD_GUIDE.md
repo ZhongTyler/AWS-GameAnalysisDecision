@@ -2,6 +2,10 @@
 
 自然语言问题直接进入[分析协议](../protocols/analysis.md)。已有材料足够时直接分析，不先打VOI分、选模式或填装配收据。来源权限和方法选择相互独立。
 
+## 先看覆盖与下一操作
+
+重要、未知或跨领域问题按[覆盖地图](coverage-map.md)从目标与必要前提选操作，不填满全部领域。症状难定位、整体衔接和知识依赖分别有对应流程；表达、多人与舒缓按项目目标进入条件分支。
+
 ## 读取匹配正文
 
 先读[统一选用规则](../protocols/selection.md)，再由[能力目录](catalogue.json)定位具体配置、Method或Procedure。使用状态、证据解释、顺序与阅读预算均由该规则拥有。专业卡不是独立Agent，也不自带查证完成或质量证明。
@@ -10,9 +14,11 @@ Agent按已有上下文准备query／ids／roles；需要候选时明确本题�
 
 ## 从具体问题开始
 
-[问题路线](problem-routes.json)连接具体问题、操作和正文。例如“成长慢”对应growth-pacing，“机制没价值”对应mechanic-value，“交互易误解”对应interaction-recovery；还覆盖战斗窗口、系统牵连、局部失衡、交付风险及叙事选择。
+[问题路线](problem-routes.json)连接具体问题、操作和正文。例如“成长慢”对应growth-pacing，“机制没价值”对应mechanic-value，“交互易误解”对应interaction-recovery；还覆盖战斗窗口、系统牵连、局部失衡、交付风险、叙事选择，以及experience-symptom、whole-experience、knowledge-discovery、social-cooperation、expression-atmosphere。
 
 Agent根据当前缺口准备如`{"problem":"growth-pacing","includeCandidates":true}`的请求；这是本题试用选择，用户不用填表。`node scripts/learning-cli.mjs resolve question.json`可查看正常／试用／停用及证据原因，lookup沿用原数组。读取正文后按返回的operation建模和查证，给出实际比较；不能把路线命中当成专家意见。
+
+自然原话未命中时先解释症状，再定向选择；命中不确认根因，未加载项是否需要补读由必要前提决定。
 
 ## 独立分工的条件
 

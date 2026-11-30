@@ -1,7 +1,7 @@
 # 从提示跟随到独立应用的学习检查
 
 - id: `PRO-UX-002-learning-evidence-guidance-fadeout`
-- content_version: `2`
+- content_version: `3`
 - role: `UX`
 - eligibility: `candidate`
 - legacy_evidence: 原版 历史内容与验证（宿主可选参考，按当前项目入口定位）；其validating与冻结PASS不证明本版有效。
@@ -19,6 +19,12 @@
 5. 证据只支持哪层就报告哪层；未支持永久移除时给可逆限定建议和下一证据，重要产品决定交用户。
 
 可选操作方法：[experience-hypothesis-chain](../methods/experience-hypothesis-chain.method.md)、[challenge-rhythm-theme-plan](../methods/challenge-rhythm-theme-plan.method.md)。
+
+## 检查合理旧理解怎样被更新
+
+列玩家已经知道的规则、此次可发现的新关系、试错代价和可解释反馈。观察无答案提示的独立应用，并在有依据时检查新布局或组合迁移；不要把撤去全部访问支持当作无提示测试。
+
+合成检查：早期箱子只被推行，后段水位使浮力变得重要，应提供可观察证据让玩家修正用途模型。若关键线索根本未出现，失败先归于材料不足，不能直接认定玩家没有学习能力。
 
 ## 展开例与反例
 

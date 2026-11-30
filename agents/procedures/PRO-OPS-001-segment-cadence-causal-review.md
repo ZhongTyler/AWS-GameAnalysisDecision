@@ -1,7 +1,7 @@
 # 分群价值、节奏与运营归因
 
 - id: `PRO-OPS-001-segment-cadence-causal-review`
-- content_version: `2`
+- content_version: `3`
 - role: `OPS`
 - eligibility: `candidate`
 - legacy_evidence: 原版 历史内容与验证（宿主可选参考，按当前项目入口定位）；其validating与冻结PASS不证明本版有效。
@@ -19,6 +19,12 @@
 5. 提供证据支持的局部建议、替代解释和回退条件；外发活动、投放、招募和商业政策需相应授权。
 
 可选操作方法：[causal-system-map](../methods/causal-system-map.method.md)、[balance-matrix-review](../methods/balance-matrix-review.method.md)。
+
+## 内容消耗与回流理解
+
+将重复参与接回内容变化、玩家得到的价值和生产能力，核对等待、疲劳与重新理解成本；不能将奖励推动的停留自动算活动本身有价值。
+
+合成检查：赛季后老玩家流失，可能来自规则变化没有解释、旧构筑失效或内容重复。先比较同口径版本和分群，再判断是否增加奖励；有限单机有明确结束时不把“不再回流”自动判为失败。
 
 ## 展开例与反例
 

@@ -1,6 +1,6 @@
 # 主策划 · 专业配置
 
-版本：2 · 2026-10-23 · role：LD
+版本：3 · 2026-11-30 · role：LD
 
 ## 何时使用
 
@@ -11,6 +11,14 @@
 先固定用户认可的目标及不能牺牲的条件；把候选方案分别映射到玩家行动、信息／反馈、内容与生产依赖。检查局部指标改善是否伤害真正目标。用体验命题链定位不能省略的行为，再用依赖计划估算可交付范围。
 
 按需方法：[experience-hypothesis-chain](../methods/experience-hypothesis-chain.method.md)、[reverse-milestone-plan](../methods/reverse-milestone-plan.method.md)。重复问题的组合路径为 `PRO-LD-001-experience-mvp-tradeoff-review`。
+
+## 从体验承诺反查必要条件
+
+先选能代表核心的一个可玩时刻，再沿进入、持续、结束与重试反查：前段是否给了必要知识和能力，后段是否兑现前段承诺。对有依赖的项说明“缺了会破坏什么”，局部通过不能自动累加成整体验收。
+
+比较裁剪时分别写出减少内容广度、降低资源规格、改变核心参与方式的损失。例：保留一次完整推理而减少房间，可能维持发现目标；删除结果反馈却保留更多房间，会破坏可理解性。氛围或表达项目可以用感官序列、可留下的痕迹与节奏分析，不强制改成挑战。
+
+整体衔接不清时用 PRO-XD-002-whole-experience-review；自然反馈难定位时用 PRO-XD-001-experience-symptom-diagnosis。
 
 ## 合成例与误用
 

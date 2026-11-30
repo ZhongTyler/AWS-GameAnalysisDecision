@@ -2,7 +2,7 @@
   "schema_version": 1,
   "id": "game-analysis-decision",
   "name": "GameAnalysisDecision",
-  "version": "2.1.0",
+  "version": "2.2.0",
   "repository": "https://github.com/ZhongTyler/AWS-GameAnalysisDecision.git",
   "payload": ".",
   "entrypoints": {
@@ -11,7 +11,8 @@
     "manager": ".module/module_manager.py"
   },
   "runtime": [
-    "Node.js 22+ for optional task preparation tools"
+    "Node.js 22+ for optional task preparation tools",
+    "Python 3.11+ and a separately configured Codex CLI only for optional native subagent execution"
   ],
   "provides": [
     "game-analysis"

@@ -127,6 +127,94 @@
         "expert-NAR"
       ],
       "operation": "追踪世界规则、信息到达、玩家选择与状态后果，检查角色行动动机。"
+    },
+    {
+      "id": "experience-symptom",
+      "title": "体验症状诊断",
+      "aliases": [
+        "玩起来太拖",
+        "太拖",
+        "没劲",
+        "体验症状",
+        "不知道下一步该干什么"
+      ],
+      "ids": [
+        "PRO-XD-001-experience-symptom-diagnosis",
+        "experience-hypothesis-chain",
+        "PRO-UX-001-state-input-feedback-recovery-audit",
+        "expert-LD"
+      ],
+      "operation": "关联版本和具体时刻，比较竞争解释，实际核查能改变修法的证据，再作最小修正和回归。"
+    },
+    {
+      "id": "whole-experience",
+      "title": "整体体验与跨段审查",
+      "aliases": [
+        "整体体验审查",
+        "全程衔接",
+        "跨段断层",
+        "整局审查"
+      ],
+      "ids": [
+        "PRO-XD-002-whole-experience-review",
+        "causal-system-map",
+        "challenge-rhythm-theme-plan",
+        "expert-LD"
+      ],
+      "operation": "沿代表性流程正查体验承诺、反查知识能力资源前提，区分局部成立与整体成立。"
+    },
+    {
+      "id": "knowledge-discovery",
+      "title": "探索与知识依赖",
+      "aliases": [
+        "推理没有发现感",
+        "没有发现感",
+        "知识依赖",
+        "线索依赖",
+        "解谜软锁"
+      ],
+      "ids": [
+        "PRO-LVL-002-knowledge-dependency-review",
+        "PRO-UX-002-learning-evidence-guidance-fadeout",
+        "expert-LVL",
+        "experience-hypothesis-chain"
+      ],
+      "operation": "分开状态可达、知识可得和可推断，追踪AND/OR前提、合理旧理解、异常顺序与恢复。"
+    },
+    {
+      "id": "social-cooperation",
+      "title": "多人合作与责任关系",
+      "aliases": [
+        "多人合作关系",
+        "合作行动权",
+        "连坐责任",
+        "合作没有意义"
+      ],
+      "ids": [
+        "causal-system-map",
+        "PRO-XD-002-whole-experience-review",
+        "experience-hypothesis-chain",
+        "expert-SYS"
+      ],
+      "operation": "追踪谁的行为改变谁的行动空间、信息和失败责任，匹配沟通、信任及恢复前提。"
+    },
+    {
+      "id": "expression-atmosphere",
+      "title": "表达氛围与舒缓体验",
+      "aliases": [
+        "表达空间",
+        "氛围体验",
+        "舒缓体验",
+        "感官体验"
+      ],
+      "ids": [
+        "experience-hypothesis-chain",
+        "PRO-UX-001-state-input-feedback-recovery-audit",
+        "expert-NAR",
+        "CTX-AUDIO",
+        "CTX-PHIL"
+      ],
+      "operation": "从既定价值检查感官序列、持续痕迹、负担和退出，不强加胜负或风险收益选择。"
     }
   ]
 }

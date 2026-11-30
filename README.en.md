@@ -41,3 +41,7 @@ The [AWS overview](https://github.com/ZhongTyler/AgentWorkSpace) presents the fu
 ## Bounded independent investigations
 
 `node scripts/subagent-task.mjs --request <task.json>` prepares one bounded task from the existing professional selection. The optional Codex role is bundled with the module. See [host support and fallback](protocols/subagents.md). Actual invocation requires host discovery, supported execution tools and current authorization.
+
+<!-- release:2.2.0 -->
+Expands professional routes and dependency-specific completion criteria. The optional native runner distinguishes complete receipt, actual adoption and reasoned unused assets while preserving host-authorized normal/trial status. Users still ask natural questions.
+[Release and recovery](docs/releases/2.2.0.md)

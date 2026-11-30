@@ -1,7 +1,7 @@
 # 战斗可辨认与实际行动窗口
 
 - id: `PRO-COM-001-combat-readability-window-audit`
-- content_version: `2`
+- content_version: `3`
 - role: `COM`
 - eligibility: `candidate`
 - legacy_evidence: 原版 历史内容与验证（宿主可选参考，按当前项目入口定位）；其validating与冻结PASS不证明本版有效。
@@ -19,6 +19,12 @@
 5. 给出授权内最小修正与回归场景，标明还需真实操作验证的部分；若本来依靠预判，检查可学习先兆而非一律延长预警。
 
 可选操作方法：[balance-matrix-review](../methods/balance-matrix-review.method.md)、[experience-hypothesis-chain](../methods/experience-hypothesis-chain.method.md)。
+
+## 遭遇组合与阶段回归
+
+时间线成立后，核遭遇目标、敌方意图和空间位置如何组合。比较单敌、并发和阶段切换时的合法回应、资源及取消恢复；把看不清、无解和回应代价过高分开。
+
+合成检查：两招各有足够单独窗口，叠加后覆盖全部安全区，需要调整组合或先兆，而非只提高血量。若敌方出招互斥，就不把不可能同时出现的压力相加。
 
 ## 展开例与反例
 

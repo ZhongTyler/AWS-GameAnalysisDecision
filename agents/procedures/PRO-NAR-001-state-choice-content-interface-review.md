@@ -1,7 +1,7 @@
 # 叙事信息、选择与状态接口
 
 - id: `PRO-NAR-001-state-choice-content-interface-review`
-- content_version: `2`
+- content_version: `3`
 - role: `NAR`
 - eligibility: `candidate`
 - legacy_evidence: 原版 历史内容与验证（宿主可选参考，按当前项目入口定位）；其validating与冻结PASS不证明本版有效。
@@ -19,6 +19,12 @@
 5. 给可用的条件／状态规则和内容依赖；主题、玩家自由与重要角色走向取舍由用户决定，实际情绪由真实体验验证。
 
 可选操作方法：[causal-system-map](../methods/causal-system-map.method.md)、[experience-hypothesis-chain](../methods/experience-hypothesis-chain.method.md)。
+
+## 传达路径与线性表达
+
+在知情和状态检查之外，沿一个实际片段核信息由文本、环境、操作还是演出到达，并检查行动和反馈能否承接主题。线性作品不必增加分支来证明有表达。
+
+合成检查：玩家保留旧物痕迹后，陈列物仍被自动替换成全新外观，文字对选择的赞美无法补状态后果。若用户目标本来是统一修复成新品，则按该目标解释，不替用户改变主题。
 
 ## 展开例与反例
 

@@ -253,7 +253,9 @@
       "source_refs": [
         "knowledge:wiki:核心体验与玩法组合设计",
         "knowledge:principle:DPR-LD-001",
-        "knowledge:principle:DPR-GP-001"
+        "knowledge:principle:DPR-GP-001",
+        "knowledge:wiki:游戏分析学术框架：形式、体验与文化",
+        "knowledge:wiki:玩家价值与乐趣设计"
       ]
     },
     {
@@ -278,7 +280,8 @@
         "knowledge:wiki:游戏的结构分层",
         "knowledge:principle:DPR-SYS-001",
         "knowledge:principle:DPR-SYS-003",
-        "knowledge:principle:DPR-GP-004"
+        "knowledge:principle:DPR-GP-004",
+        "knowledge:wiki:涌现与可能性空间设计"
       ],
       "default_use": true
     },
@@ -320,7 +323,9 @@
       "source_refs": [
         "knowledge:wiki:关卡设计方法论：挑战、生产与验证",
         "knowledge:principle:DPR-LVL-002",
-        "knowledge:principle:DPR-UX-002"
+        "knowledge:principle:DPR-UX-002",
+        "knowledge:wiki:解谜规则学习与题组设计",
+        "knowledge:wiki:空间导航：认知地图、兴趣点与重新定向"
       ]
     },
     {
@@ -603,6 +608,77 @@
         "knowledge:principle:DPR-PM-003"
       ],
       "legacy_path": "agents/memory/assets/PM/PRO-PM-001-exit-dependency-risk-plan.md"
+    },
+    {
+      "id": "PRO-XD-001-experience-symptom-diagnosis",
+      "path": "agents/procedures/PRO-XD-001-experience-symptom-diagnosis.md",
+      "roles": [
+        "LD",
+        "GP",
+        "COM",
+        "UX",
+        "NUM",
+        "LVL",
+        "NAR"
+      ],
+      "topics": [
+        "体验症状诊断与改动验证",
+        "太拖 没劲 不知道下一步 症状归因 竞争解释"
+      ],
+      "source_refs": [
+        "knowledge:wiki:原型验证与设计认知",
+        "knowledge:wiki:玩家价值与乐趣设计"
+      ],
+      "kind": "procedure",
+      "version": 2,
+      "eligibility": "candidate"
+    },
+    {
+      "id": "PRO-XD-002-whole-experience-review",
+      "path": "agents/procedures/PRO-XD-002-whole-experience-review.md",
+      "roles": [
+        "LD",
+        "GP",
+        "SYS",
+        "NUM",
+        "LVL",
+        "UX",
+        "NAR",
+        "PM"
+      ],
+      "topics": [
+        "整体体验与跨领域审查",
+        "整局 全程衔接 跨段依赖 贯穿 体验承诺覆盖"
+      ],
+      "source_refs": [
+        "knowledge:wiki:原型验证与设计认知",
+        "knowledge:raw:异星工厂太空时代贯穿试玩与迭代复盘-Factorio-kovarex-20240628"
+      ],
+      "kind": "procedure",
+      "version": 2,
+      "eligibility": "candidate"
+    },
+    {
+      "id": "PRO-LVL-002-knowledge-dependency-review",
+      "path": "agents/procedures/PRO-LVL-002-knowledge-dependency-review.md",
+      "roles": [
+        "LVL",
+        "GP",
+        "UX",
+        "NAR"
+      ],
+      "topics": [
+        "探索与知识依赖分析",
+        "推理没有发现感 线索依赖 AND OR 软锁 提前到达 合理误导"
+      ],
+      "source_refs": [
+        "knowledge:wiki:解谜规则学习与题组设计",
+        "knowledge:wiki:空间导航：认知地图、兴趣点与重新定向",
+        "knowledge:raw:解谜顿悟的误导与规则再发现-腾讯GWB-Red-20211026"
+      ],
+      "kind": "procedure",
+      "version": 2,
+      "eligibility": "candidate"
     }
   ],
   "retired_ids": [

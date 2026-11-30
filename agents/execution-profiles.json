@@ -1,0 +1,61 @@
+{
+  "schema": "gad-execution-profiles/v1",
+  "profiles": [
+    {
+      "agent_type": "tw_gad_investigator",
+      "role": null,
+      "config_file": ".codex/agents/tw_gad_investigator.toml",
+      "description": "Investigate one bounded GAD evidence or cross-domain subquestion",
+      "required_assets": [],
+      "required_any_of": []
+    },
+    {
+      "agent_type": "tw_gad_gameplay",
+      "role": "GP",
+      "config_file": ".codex/agents/tw_gad_gameplay.toml",
+      "description": "Investigate a bounded gameplay or mechanic subquestion using currently loaded GP content",
+      "required_assets": ["expert-GP"],
+      "required_any_of": [
+        "PRO-GP-001-mechanic-cross-context-greybox",
+        "PRO-LVL-002-knowledge-dependency-review",
+        "PRO-XD-002-whole-experience-review",
+        "PRO-XD-001-experience-symptom-diagnosis",
+        "experience-hypothesis-chain",
+        "causal-system-map",
+        "paired-state-value-comparison"
+      ]
+    },
+    {
+      "agent_type": "tw_gad_numbers",
+      "role": "NUM",
+      "config_file": ".codex/agents/tw_gad_numbers.toml",
+      "description": "Investigate a bounded numerical, distribution or economy subquestion using currently loaded NUM content",
+      "required_assets": ["expert-NUM"],
+      "required_any_of": [
+        "PRO-NUM-001-anchor-distribution-calibration",
+        "balance-matrix-review",
+        "causal-system-map",
+        "paired-state-value-comparison",
+        "PRO-XD-001-experience-symptom-diagnosis",
+        "PRO-XD-002-whole-experience-review"
+      ]
+    },
+    {
+      "agent_type": "tw_gad_interaction",
+      "role": "UX",
+      "config_file": ".codex/agents/tw_gad_interaction.toml",
+      "description": "Investigate a bounded interaction or learning subquestion using currently loaded UX content",
+      "required_assets": ["expert-UX"],
+      "required_any_of": [
+        "PRO-UX-001-state-input-feedback-recovery-audit",
+        "PRO-UX-002-learning-evidence-guidance-fadeout",
+        "PRO-UX-003-decision-hold-evidence-reentry",
+        "PRO-XD-001-experience-symptom-diagnosis",
+        "PRO-XD-002-whole-experience-review",
+        "PRO-LVL-002-knowledge-dependency-review",
+        "experience-hypothesis-chain",
+        "challenge-rhythm-theme-plan"
+      ]
+    }
+  ]
+}

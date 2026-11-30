@@ -60,3 +60,7 @@ node --test tests/test-provider-v2.mjs tests/test-learning-v2.mjs tests/test-ada
 ## Bounded independent investigations
 
 `node scripts/subagent-task.mjs --request <task.json>` prepares one bounded task from the existing professional selection. The optional Codex role is bundled with the module. See [host support and fallback](protocols/subagents.md). Actual invocation requires host discovery, supported execution tools and current authorization.
+
+<!-- release:2.2.0 -->
+新增按症状、整体体验、知识依赖与多人问题选用的专业内容，细化完成条件；可选原生子任务执行器分开核对完整实收、实际采用与未用理由。normal/trial沿宿主授权，普通用户仍直接提自然问题。
+[Release and recovery](docs/releases/2.2.0.md)

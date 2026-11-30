@@ -1,7 +1,7 @@
 # 可验收出口、依赖与风险计划
 
 - id: `PRO-PM-001-exit-dependency-risk-plan`
-- content_version: `2`
+- content_version: `3`
 - role: `PM`
 - eligibility: `candidate`
 - legacy_evidence: 原版 历史内容与验证（宿主可选参考，按当前项目入口定位）；其validating与冻结PASS不证明本版有效。
@@ -19,6 +19,12 @@
 5. 执行可自主的工程任务，集中重要范围／费用决定；报告真实验证和剩余外部条件，不靠隐藏未完成项闭合。
 
 可选操作方法：[reverse-milestone-plan](../methods/reverse-milestone-plan.method.md)。
+
+## 证据依赖与用户介入
+
+为关键交付列最迟验证时机和依赖版本，先做会改变承诺的便宜检查。变更后只重验受影响范围；等待外部必要条件时保留可继续的独立工作。
+
+合成检查：移动速度变化影响关卡窗口和镜头，应复验这些关系；无关的配方守恒仍可复用。中间的可逆参数和普通修复由Agent完成，不能把每个节点升级成人工门。
 
 ## 展开例与反例
 
