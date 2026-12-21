@@ -2,7 +2,7 @@
   "schema_version": 1,
   "id": "game-analysis-decision",
   "name": "GameAnalysisDecision",
-  "version": "2.2.0",
+  "version": "2.2.1",
   "repository": "https://github.com/ZhongTyler/AWS-GameAnalysisDecision.git",
   "payload": ".",
   "entrypoints": {

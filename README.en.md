@@ -1,5 +1,7 @@
 # GameAnalysisDecision
 
+Original work by ZhongTyler is licensed under [MIT + NO CLAUDE (MITNC-1.0)](LICENSE). Section 2 excludes Anthropic and other defined parties. Independent users may choose their tools for their own non-Anthropic purposes. Third-party material and earlier versions retain their respective terms.
+
 [简体中文](README.md)
 
 Analyze game evidence and conditional design decisions.

@@ -9,9 +9,9 @@
     ".module/module_docs.py": "b0d9cf2aaba187d14be679de61f16c3dfc9c8346ff4739d176fa58983ab7ae65",
     ".module/module_manager.py": "faa9380a65ad962b51a22ba960b3f3a28a32c2afa2953498102aafb9aa6dda86",
     "AGENTS.md": "d5bc95cf4601804c4c1647fc0264872888212b908d56fa7460025b331e273927",
-    "LICENSE": "833d6fe27647cc75fef801dbe3a192ef4230447d878a69bfce70b80f7e9f518a",
-    "README.en.md": "25976c1ea218a22120086b1268d8813b2e21ee8b72881bb6f27d3dea9758635f",
-    "README.md": "6967960f1ada5cc5c683078baac322ca176254cbed332709807cce870601998a",
+    "LICENSE": "29c36e08f52518c71aaf7d258c7223e173f9d3de02eda79bf22b0c0b6678ae36",
+    "README.en.md": "1a86cce27cce390cd702e96c439d174474c15e0095929ec263821e8bdeb0c850",
+    "README.md": "9f7b806f73da955ad911de0173ccca900f64139277e725d0283eb2b5143e9845",
     "_release.json": "eaef3a270c91adcb895775e0789af05a7c4b65ba6ff41e8b7ad778f245eee0e8",
     "adapters/v2/README.md": "33ba1fc65b2d752dfce96d624d0de28fd514d635478c6784c2e63ffde236329a",
     "adapters/v2/contract.schema.json": "1e31a4cf836a92c73e6b02f0e1991d01b778f4064b639a92238192950d866bdd",
@@ -64,7 +64,7 @@
     "examples/query.json": "3103ac53e236b51314d926624510ac9234b72256560dc430673a8fef5d3569eb",
     "learning/README.md": "4da4bb34543df7e318dae3d0d91d61557638956c91c5af7a07271a8a50ebdf81",
     "learning/state.json": "b20735c556bde3ca6ce8bd17e4c3594a3f1a19fb70f2808d412593dfdd735ffa",
-    "module.json": "1cb871fcff941565f07b827e69f04ef86b16fe0cc2a670706e96b0e292c6f1c7",
+    "module.json": "3939b35e0fbfedfd8c198f5b1c2ba46ee76d49a781788d3f717351f08c9ce388",
     "protocols/analysis.md": "e02842503617f03f5c3866d38d646d3316bd6fc651a1205b2d3916dfa891a884",
     "protocols/delivery.md": "6a0fae6a1c4a24015530d1647af056dd44d786fe78fbca3a5a8d9cb3592f9bbf",
     "protocols/knowledge-boundary.md": "f0d3811a1a8d0b2c9788887e6c95ba94cbe6cb3ef27ee25a5c1e0004dbffba46",
@@ -101,5 +101,5 @@
   },
   "id": "game-analysis-decision",
   "schema_version": 1,
-  "version": "2.2.0"
+  "version": "2.2.1"
 }
